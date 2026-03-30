@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.spec
+.eggs/
+venv/
+.venv/
+env/
+.env
+*.dmg
+*.app
+.DS_Store
+config.json
